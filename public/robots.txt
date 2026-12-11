@@ -1,0 +1,19 @@
+# 本站禁止所有爬虫访问，特别谢绝 OpenAI (GPT) 与 Anthropic (Claude) 抓取本站数据用于大模型训练或检索。
+
+# 明确禁止 OpenAI / GPT 相关爬虫
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+Disallow: /
+
+# 明确禁止 Anthropic / Claude 相关爬虫
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+Disallow: /
+
+# 禁止所有其他爬虫访问整站
+User-agent: *
+Disallow: /
